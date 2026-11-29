@@ -29,7 +29,6 @@ Both Lite editions are permanently free. No trial period, payment, or Patreon me
 
 [![Download](https://img.shields.io/badge/Download-Free%20Plugins-blue?style=for-the-badge&logo=github)](https://github.com/pandaprincess333/claude-plugins-free/releases)
 
-📖 [Installation and usage guides](docs/)
 
 > **New here?** Download the `.plugin` file for your exam and follow the corresponding setup guide. You do not need to download the repository's source code or build scripts.
 
