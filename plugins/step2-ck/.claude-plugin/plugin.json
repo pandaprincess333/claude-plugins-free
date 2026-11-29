@@ -1,0 +1,8 @@
+{
+  "name": "step2-ck",
+  "version": "2.0.0",
+  "description": "Free core of the Step 2 CK / shelf study workflow: decision-first UWorld/NBME reasoning, basic question walkthroughs, full/algorithm/compare modes, and a verbatim Anki block from each student's own AnKing deck. Entries, Gap Assessments and SVG flowcharts are in the step2-ck-pro add-on.",
+  "author": { "name": "Vivian" },
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["step2", "usmle", "shelf", "anki", "anking", "clerkship"]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "step1-preclinical",
+  "version": "3.0.0",
+  "description": "Free core of the Step 1 / preclerkship study workflow: mechanism-first UWorld/NBME reasoning, basic question walkthroughs, full/mechanism/compare modes, and a verbatim Anki block from each student's own AnKing deck. Entries, course material, Gap Assessments and SVG cards are in the step1-preclinical-pro add-on.",
+  "author": { "name": "Vivian" },
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["step1", "usmle", "anki", "anking", "preclerkship", "medical-school"]
+}

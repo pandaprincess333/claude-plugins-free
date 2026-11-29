@@ -1,0 +1,21 @@
+{
+  "_help": "All settings are optional. Leave them blank and the export still works on any AnKing v12 deck. Tag matching ignores capital letters.",
+  "_current_rotation": "The shelf/rotation you're on now: IM, Surgery, Neuro, Psych, Peds, ObGyn, FM or EM. Write \"Dedicated\" during Step 2 CK dedicated. Claude weights examples and card choice toward it.",
+  "current_rotation": "",
+  "_personal_tag_prefix": "Tag prefix you put on your OWN cards, e.g. \"#mytags\". Those cards are exported too (shown as s = pp). Leave \"\" if you don't make your own cards.",
+  "personal_tag_prefix": "",
+  "_retire_tags": "Tags you use to retire cards on purpose (low yield, too easy, wrong). Claude never suggests these cards for study. e.g. [\"#mytags::retire\"]",
+  "retire_tags": [],
+  "_yield_override_tags": "Your own yield tags. They beat AnKing's yield tiers. Any part of a tag works, e.g. \"mytags::yield::low\".",
+  "yield_override_tags": {
+    "high": [],
+    "mid": [],
+    "low": []
+  },
+  "_missed_questions_field": "Name of the note field where you paste missed question IDs (AnKing note type: Missed Questions).",
+  "missed_questions_field": "Missed Questions",
+  "_include_step1": "true = also export AnKing Step 1 cards (SketchyPharm, Bootcamp, etc.) as Step 1 foundations. Recommended.",
+  "include_step1": true,
+  "_include_step3": "true = also export AnKing Step 3-only cards.",
+  "include_step3": true
+}

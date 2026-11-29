@@ -1,0 +1,14 @@
+Put your school's course material here, one folder per block:
+
+  courses/
+    Cardio-Pulm/
+      L04 Heart failure.pptx
+      Week 3 objectives.pdf
+    Renal/
+      ...
+
+- Name each folder the way you name the block in config.json "current_block" (capitals don't matter).
+- Works with .pptx (slides and speaker notes), .pdf, .docx, .txt and .md. Images and scanned PDFs work too; Claude opens them directly instead of searching them.
+- Short, clear file names help: Claude cites them as 📘 [file name] s[slide] in its tables.
+- Keep faculty slides to yourself or your class. Don't put them in the plugin or post them publicly.
+- The _index folder is a cache Claude creates. You can delete it at any time; it rebuilds itself.

@@ -1,0 +1,28 @@
+{
+  "_help": "All settings are optional. Leave them blank and everything still works on any AnKing Step 1 (v12) deck. Tag matching ignores capital letters. Claude's setup skill can fill these in for you.",
+
+  "_current_block": "The block you're in now, e.g. \"Cardio-Pulm\". Write \"Dedicated\" during Step 1 dedicated. Claude weights examples toward this block. If a folder with this name exists in courses/, that is the course material Claude searches by default.",
+  "current_block": "",
+
+  "_course_mode": "\"on_request\" = Claude uses your courses/ folder only when you ask (\"with my course material\", \"for my school exam\", or you name a lecture). \"auto\" = Claude also checks the current block's folder for every entry and LECTURE request. Files you attach to a message are always used.",
+  "course_mode": "on_request",
+
+  "_personal_tag_prefix": "Tag prefix you put on your OWN cards, e.g. \"#mytags\". Those cards are exported as s = pp. Leave \"\" if you don't make your own cards.",
+  "personal_tag_prefix": "",
+
+  "_retire_tags": "Tags you use to retire cards on purpose (low yield, too easy, poorly worded, outdated). Claude never suggests these cards for study. e.g. [\"#mytags::retire\"]",
+  "retire_tags": [],
+
+  "_yield_override_tags": "Your own yield tags. They beat AnKing's #Low/HighYield tiers. Any part of a tag works, e.g. \"mytags::yield::low\".",
+  "yield_override_tags": {
+    "high": [],
+    "mid": [],
+    "low": []
+  },
+
+  "_missed_questions_field": "Name of the note field where you paste missed question IDs (AnKing note type: Missed Questions).",
+  "missed_questions_field": "Missed Questions",
+
+  "_include_step2": "true = also export AnKing Step 2-only cards (shown as low-relevance background).",
+  "include_step2": false
+}
